@@ -18,7 +18,7 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 
 load_dotenv()
 groq_key = st.secrets["GROQ_API_KEY"]
-google_key = st.secrets["GOOGLE_API_KEY"]
+google_key = st.secrets["GEMINI_API_KEY"]
 
 # ---------------- Session State ---------------- #
 
