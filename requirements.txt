@@ -1,0 +1,16 @@
+langchain
+langchain-google-genai
+dotenv   
+fastapi
+uvicorn
+langchain-groq
+langgraph
+langchain-community
+google-search-results
+duckduckgo-search
+streamlit
+pypdf
+beautifulsoup4
+langchain-text-splitters
+langchain-chroma
+pydantic
